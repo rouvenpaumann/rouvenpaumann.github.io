@@ -290,8 +290,9 @@
   /* Mobile: Kopfzeile und untere Buttons ohne Überlappung */
   @media(max-width:640px){
     .bar{gap:8px;padding-left:12px;padding-right:12px;width:100%}
-    .brand{font-size:.95rem;gap:7px;white-space:nowrap;min-width:0}
-    .brand img{height:32px}
+    .brand{font-size:0;gap:0;white-space:nowrap;min-width:0;flex:none}
+    .brand span{display:none}
+    .brand img{height:36px}
     nav{gap:7px;flex:none}
     .lang-switch{padding:2px;gap:1px}
     .lang-switch button{font-size:.8rem;padding:4px 8px}
@@ -304,8 +305,7 @@
   }
   @media(max-width:400px){
     .bar{gap:6px;padding-left:10px;padding-right:10px}
-    .brand{font-size:.86rem;gap:6px}
-    .brand img{height:29px}
+    .brand img{height:33px}
     nav{gap:6px}
     .lang-switch button{font-size:.76rem;padding:3px 7px}
     nav .btn.small{font-size:.82rem;padding:7px 10px}
