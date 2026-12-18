@@ -874,6 +874,10 @@
     document.getElementById('lang-de').setAttribute('aria-pressed',lang==='de'?'true':'false');
     document.getElementById('lang-en').setAttribute('aria-pressed',lang==='en'?'true':'false');
     try{localStorage.setItem('rp-lang',lang);}catch(e){}
+    var w=document.querySelector('elevenlabs-convai');
+    if(w){ w.setAttribute('override-language',lang);
+      w.setAttribute('override-first-message', lang==='en' ? 'Hello, nice to have you here. I am Rouven Paumann\'s digital assistant and I speak with his voice. I am happy to answer your first questions about Forever, the products and your possibilities. What would you like to know?' : 'Hallo, schön, dass Du da bist. Ich bin der digitale Assistent von Rouven Paumann und spreche mit seiner Stimme. Ich beantworte Dir gern erste Fragen zu Forever, zu den Produkten und zu Deinen Möglichkeiten. Was möchtest Du wissen?');
+    }
   }
   document.getElementById('lang-de').addEventListener('click',function(){setLang('de');});
   document.getElementById('lang-en').addEventListener('click',function(){setLang('en');});
