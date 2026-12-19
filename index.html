@@ -264,9 +264,11 @@
 
   /* Sprachumschalter */
   .lang-switch{display:inline-flex;align-items:center;gap:2px;border:1.5px solid rgba(201,162,39,.55);border-radius:999px;padding:3px;flex:none}
-  .lang-switch button{background:transparent;border:0;color:var(--muted);font:inherit;font-weight:700;font-size:.9rem;padding:5px 12px;border-radius:999px;cursor:pointer}
-  .lang-switch button[aria-pressed="true"]{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1405}
-  .lang-switch .sep{color:var(--muted);font-weight:700}
+  .lang-switch button{background:transparent;border:0;padding:4px 7px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;line-height:0}
+  .lang-switch button .flag{width:26px;height:auto;display:block;border-radius:3px;opacity:.45;filter:saturate(.55);transition:opacity .15s ease,filter .15s ease}
+  .lang-switch button:hover .flag{opacity:.85;filter:saturate(.9)}
+  .lang-switch button[aria-pressed="true"]{background:linear-gradient(135deg,var(--gold2),var(--gold))}
+  .lang-switch button[aria-pressed="true"] .flag{opacity:1;filter:none}
 
   /* Mobile: Kopfzeile und untere Buttons ohne Überlappung */
   @media(max-width:640px){
@@ -276,7 +278,8 @@
     .brand img{height:36px}
     nav{gap:7px;flex:none}
     .lang-switch{padding:2px;gap:1px}
-    .lang-switch button{font-size:.8rem;padding:4px 8px}
+    .lang-switch button{padding:3px 5px}
+    .lang-switch button .flag{width:23px}
     nav .btn.small{font-size:.88rem;padding:8px 12px;white-space:nowrap}
     .wa-float{left:12px;padding:12px;bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
     .wa-float svg{width:24px;height:24px}
@@ -288,7 +291,8 @@
     .bar{gap:6px;padding-left:10px;padding-right:10px}
     .brand img{height:33px}
     nav{gap:6px}
-    .lang-switch button{font-size:.76rem;padding:3px 7px}
+    .lang-switch button{padding:3px 4px}
+    .lang-switch button .flag{width:21px}
     nav .btn.small{font-size:.82rem;padding:7px 10px}
     elevenlabs-convai{transform:scale(.76)}
   }
@@ -307,7 +311,7 @@
       <a class="hide" href="#nutzen">Was ich erwarte</a>
       <a class="hide" href="#ablauf">Der Start</a>
       <a class="hide" href="#faq">FAQs</a>
-      <span class="lang-switch" role="group" aria-label="Sprache / Language"><button type="button" id="lang-de" aria-pressed="true">DE</button><span class="sep">|</span><button type="button" id="lang-en" aria-pressed="false">EN</button></span>
+      <span class="lang-switch" role="group" aria-label="Sprache / Language"><button type="button" id="lang-de" aria-pressed="true" aria-label="Deutsch" title="Deutsch"><svg class="flag" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="24" height="16" rx="2.5" fill="#000"/><rect y="5.33" width="24" height="5.34" fill="#dd0000"/><rect y="10.67" width="24" height="5.33" fill="#ffcc00"/><rect width="24" height="16" rx="2.5" fill="none" stroke="rgba(255,255,255,.35)"/></svg></button><button type="button" id="lang-en" aria-pressed="false" aria-label="English" title="English"><svg class="flag" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="24" height="16" rx="2.5" fill="#fff"/><rect y="0.00" width="24" height="1.23" fill="#b22234"/><rect y="2.46" width="24" height="1.23" fill="#b22234"/><rect y="4.92" width="24" height="1.23" fill="#b22234"/><rect y="7.38" width="24" height="1.23" fill="#b22234"/><rect y="9.85" width="24" height="1.23" fill="#b22234"/><rect y="12.31" width="24" height="1.23" fill="#b22234"/><rect y="14.77" width="24" height="1.23" fill="#b22234"/><rect width="10.5" height="8.6" fill="#3c3b6e"/><circle cx="1.6" cy="1.4" r=".55" fill="#fff"/><circle cx="3.5" cy="1.4" r=".55" fill="#fff"/><circle cx="5.4" cy="1.4" r=".55" fill="#fff"/><circle cx="7.3" cy="1.4" r=".55" fill="#fff"/><circle cx="9.2" cy="1.4" r=".55" fill="#fff"/><circle cx="1.6" cy="3.1" r=".55" fill="#fff"/><circle cx="3.5" cy="3.1" r=".55" fill="#fff"/><circle cx="5.4" cy="3.1" r=".55" fill="#fff"/><circle cx="7.3" cy="3.1" r=".55" fill="#fff"/><circle cx="9.2" cy="3.1" r=".55" fill="#fff"/><circle cx="1.6" cy="4.8" r=".55" fill="#fff"/><circle cx="3.5" cy="4.8" r=".55" fill="#fff"/><circle cx="5.4" cy="4.8" r=".55" fill="#fff"/><circle cx="7.3" cy="4.8" r=".55" fill="#fff"/><circle cx="9.2" cy="4.8" r=".55" fill="#fff"/><circle cx="1.6" cy="6.5" r=".55" fill="#fff"/><circle cx="3.5" cy="6.5" r=".55" fill="#fff"/><circle cx="5.4" cy="6.5" r=".55" fill="#fff"/><circle cx="7.3" cy="6.5" r=".55" fill="#fff"/><circle cx="9.2" cy="6.5" r=".55" fill="#fff"/><rect width="24" height="16" rx="2.5" fill="none" stroke="rgba(255,255,255,.35)"/></svg></button></span>
       <a class="btn small" href="#kontakt">Kontakt</a>
     </nav>
   </div>
