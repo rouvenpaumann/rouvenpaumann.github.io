@@ -56,9 +56,9 @@
   <div class="buttons">
     <a class="btn whatsapp" id="btn-whatsapp" href="https://wa.me/4917641473072?text=Hallo%20Rouven%2C%20ich%20habe%20Deine%20Karte%20bekommen%20und%20Interesse.%20Ich%20m%C3%B6chte%20gerne%20mehr%20erfahren."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.07.81.82-3-.2-.31a8.08 8.08 0 1 1 6.88 3.81zm4.44-6.06c-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.25-.63.79-.77.95-.14.16-.29.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.44-1.35-1.68-.14-.25-.02-.38.11-.51.11-.11.24-.29.37-.43.12-.15.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.24-.86.84-.86 2.05 0 1.21.88 2.37 1 2.53.12.17 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.18 1.12.16 1.54.1.47-.07 1.44-.59 1.65-1.16.2-.57.2-1.05.14-1.16-.06-.1-.22-.16-.46-.28z"/></svg><span data-i18n="whatsapp">Schreib mir auf WhatsApp</span></a>
     <a class="btn mail" id="btn-mail" href="mailto:info@rouven-paumann.de?subject=Ich%20habe%20Interesse%20und%20m%C3%B6chte%20gerne%20mehr%20erfahren&amp;body=Hallo%20Rouven%2C%0A%0Aich%20habe%20Deine%20Karte%20bekommen%20und%20Interesse.%20Ich%20m%C3%B6chte%20gerne%20mehr%20erfahren.%0A%0AViele%20Gr%C3%BC%C3%9Fe"><span data-i18n="mail">Schreib mir eine E-Mail</span></a>
-    <a class="btn more" href="https://rouven-paumann.de/"><span data-i18n="more">Mehr über mich und meine Arbeit</span></a>
+    <a class="btn more" id="btn-more" href="https://rouven-paumann.de/?lang=de"><span data-i18n="more">Mehr über mich und meine Arbeit</span></a>
   </div>
-  <footer><a href="https://rouven-paumann.de/#impressum" data-i18n="legal">Impressum &amp; Datenschutz</a></footer>
+  <footer><a id="btn-legal" href="https://rouven-paumann.de/?lang=de#impressum" data-i18n="legal">Impressum &amp; Datenschutz</a></footer>
 </main>
 
 <script>
@@ -80,7 +80,9 @@
       logoAlt:"Logo von Rouven Paumann, goldenes RP-Monogramm",
       photoAlt:"Rouven Paumann l\u00e4chelt in die Kamera, Arme verschr\u00e4nkt, schwarzes T-Shirt vor dunkelblauem Hintergrund mit goldenem Licht",
       waHref:"https://wa.me/4917641473072?text=Hallo%20Rouven%2C%20ich%20habe%20Deine%20Karte%20bekommen%20und%20Interesse.%20Ich%20m%C3%B6chte%20gerne%20mehr%20erfahren.",
-      mailHref:"mailto:info@rouven-paumann.de?subject=Ich%20habe%20Interesse%20und%20m%C3%B6chte%20gerne%20mehr%20erfahren&body=Hallo%20Rouven%2C%0A%0Aich%20habe%20Deine%20Karte%20bekommen%20und%20Interesse.%20Ich%20m%C3%B6chte%20gerne%20mehr%20erfahren.%0A%0AViele%20Gr%C3%BC%C3%9Fe"
+      mailHref:"mailto:info@rouven-paumann.de?subject=Ich%20habe%20Interesse%20und%20m%C3%B6chte%20gerne%20mehr%20erfahren&body=Hallo%20Rouven%2C%0A%0Aich%20habe%20Deine%20Karte%20bekommen%20und%20Interesse.%20Ich%20m%C3%B6chte%20gerne%20mehr%20erfahren.%0A%0AViele%20Gr%C3%BC%C3%9Fe",
+      moreHref:"https://rouven-paumann.de/?lang=de",
+      legalHref:"https://rouven-paumann.de/?lang=de#impressum"
     },
     en:{
       eyebrow:"Health \u00b7 Relationships \u00b7 Wealth",
@@ -98,7 +100,9 @@
       logoAlt:"Logo of Rouven Paumann, golden RP monogram",
       photoAlt:"Rouven Paumann smiles at the camera, arms crossed, black T-shirt against a dark blue background with golden light",
       waHref:"https://wa.me/4917641473072?text=Hi%20Rouven%2C%20I%20got%20your%20card%20and%20I%27m%20interested.%20I%27d%20love%20to%20learn%20more.",
-      mailHref:"mailto:info@rouven-paumann.de?subject=I%27m%20interested%20and%20would%20like%20to%20learn%20more&body=Hi%20Rouven%2C%0A%0AI%20got%20your%20card%20and%20I%27m%20interested.%20I%27d%20love%20to%20learn%20more.%0A%0ABest%20regards"
+      mailHref:"mailto:info@rouven-paumann.de?subject=I%27m%20interested%20and%20would%20like%20to%20learn%20more&body=Hi%20Rouven%2C%0A%0AI%20got%20your%20card%20and%20I%27m%20interested.%20I%27d%20love%20to%20learn%20more.%0A%0ABest%20regards",
+      moreHref:"https://rouven-paumann.de/?lang=en",
+      legalHref:"https://rouven-paumann.de/?lang=en#impressum"
     }
   };
   function setLang(lang){
@@ -115,6 +119,9 @@
     document.getElementById("img-photo").setAttribute("alt",t.photoAlt);
     document.getElementById("btn-whatsapp").setAttribute("href",t.waHref);
     document.getElementById("btn-mail").setAttribute("href",t.mailHref);
+    document.getElementById("btn-more").setAttribute("href",t.moreHref);
+    document.getElementById("btn-legal").setAttribute("href",t.legalHref);
+    try{var u=new URL(window.location.href);u.searchParams.set("lang",lang);window.history.replaceState(null,"",u);}catch(e){}
     document.getElementById("lang-de").setAttribute("aria-pressed",lang==="de"?"true":"false");
     document.getElementById("lang-en").setAttribute("aria-pressed",lang==="en"?"true":"false");
     try{localStorage.setItem("rp-lang",lang);}catch(e){}
@@ -122,7 +129,8 @@
   document.getElementById("lang-de").addEventListener("click",function(){setLang("de");});
   document.getElementById("lang-en").addEventListener("click",function(){setLang("en");});
   var saved=null;
-  try{saved=localStorage.getItem("rp-lang");}catch(e){}
+  try{var q=new URLSearchParams(window.location.search).get("lang");if(q==="en"||q==="de")saved=q;}catch(e){}
+  if(!saved){try{saved=localStorage.getItem("rp-lang");}catch(e){}}
   if(saved!=="en"&&saved!=="de"){
     saved=(navigator.language&&navigator.language.toLowerCase().indexOf("de")!==0)?"en":"de";
   }
