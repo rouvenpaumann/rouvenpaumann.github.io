@@ -869,6 +869,10 @@
     });
   });
   function updateContactLinks(lang){
+    var waText=encodeURIComponent(lang==='en'?'Hello Rouven, I saw your page and would like to learn more.':'Hallo Rouven, ich habe Deine Seite gesehen und würde gern mehr erfahren.');
+    document.querySelectorAll('a[href*="wa.me/4917641473072"]').forEach(function(a){a.setAttribute('href','https://wa.me/4917641473072?text='+waText);});
+    var mailHref='mailto:info@rouven-paumann.de?subject='+encodeURIComponent(lang==='en'?"I'm interested and would like to learn more":'Ich habe Interesse und möchte gerne mehr erfahren')+'&body='+encodeURIComponent(lang==='en'?'Hi Rouven,\n\nI saw your page and I\'m interested. I\'d love to learn more.\n\nBest regards':'Hallo Rouven,\n\nich habe Deine Seite gesehen und Interesse. Ich möchte gerne mehr erfahren.\n\nViele Grüße');
+    document.querySelectorAll('a[href^="mailto:info@rouven-paumann.de"]').forEach(function(a){if(!a.closest('#impressum,#datenschutz'))a.setAttribute('href',mailHref);});
   }
   document.addEventListener('click',function(e){
     var a=e.target&&e.target.closest?e.target.closest('a[href*="wa.me/4917641473072"],a[href^="mailto:info@rouven-paumann.de"]'):null;
