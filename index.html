@@ -868,9 +868,16 @@
       if(v&&Object.prototype.hasOwnProperty.call(A,v)) attrs.push({el:el,a:a,de:v});
     });
   });
+  function updateContactLinks(lang){
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest?e.target.closest('a[href*="wa.me/4917641473072"],a[href^="mailto:info@rouven-paumann.de"]'):null;
+    if(a) updateContactLinks(window.__lang||document.documentElement.lang||'de');
+  },true);
   function setLang(lang){
     window.__lang=lang;
     document.documentElement.lang=lang;
+    updateContactLinks(lang);
     nodes.forEach(function(o){ o.node.nodeValue=(lang==='en')?T[o.de]:o.de; });
     attrs.forEach(function(o){ o.el.setAttribute(o.a,(lang==='en')?A[o.de]:o.de); });
     document.title=META[lang].title;
@@ -879,10 +886,6 @@
     document.getElementById('lang-en').setAttribute('aria-pressed',lang==='en'?'true':'false');
     try{localStorage.setItem('rp-lang',lang);}catch(e){}
     try{var u=new URL(window.location.href);u.searchParams.set('lang',lang);window.history.replaceState(null,'',u);}catch(e){}
-    var waText=encodeURIComponent(lang==='en'?'Hello Rouven, I saw your page and would like to learn more.':'Hallo Rouven, ich habe Deine Seite gesehen und würde gern mehr erfahren.');
-    document.querySelectorAll('a[href*="wa.me/4917641473072"]').forEach(function(a){a.setAttribute('href','https://wa.me/4917641473072?text='+waText);});
-    var mailHref='mailto:info@rouven-paumann.de?subject='+encodeURIComponent(lang==='en'?"I'm interested and would like to learn more":'Ich habe Interesse und möchte gerne mehr erfahren')+'&body='+encodeURIComponent(lang==='en'?'Hi Rouven,\n\nI saw your page and I\'m interested. I\'d love to learn more.\n\nBest regards':'Hallo Rouven,\n\nich habe Deine Seite gesehen und Interesse. Ich möchte gerne mehr erfahren.\n\nViele Grüße');
-    document.querySelectorAll('a[href^="mailto:info@rouven-paumann.de"]').forEach(function(a){if(!a.closest('#impressum,#datenschutz'))a.setAttribute('href',mailHref);});
     var w=document.querySelector('elevenlabs-convai');
     if(w){ w.setAttribute('override-language',lang);
       w.setAttribute('override-first-message', lang==='en' ? 'Hello, nice to have you here. I am Rouven Paumann\'s digital assistant and I speak with his voice. I am happy to answer your first questions about Forever, the products and your possibilities. What would you like to know?' : 'Hallo, schön, dass Du da bist. Ich bin der digitale Assistent von Rouven Paumann und spreche mit seiner Stimme. Ich beantworte Dir gern erste Fragen zu Forever, zu den Produkten und zu Deinen Möglichkeiten. Was möchtest Du wissen?');
