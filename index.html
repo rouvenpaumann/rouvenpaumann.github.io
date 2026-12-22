@@ -42,7 +42,7 @@
   nav a{text-decoration:none;font-weight:600;color:var(--muted);padding:8px 2px;font-size:.97rem;white-space:nowrap}
   nav a:hover{color:var(--white)}
   @media(max-width:1240px){nav{gap:12px}nav a{font-size:.93rem}}
-  @media(max-width:1180px){nav a.hide{display:none}}
+  @media(max-width:1180px){nav{flex-wrap:wrap;justify-content:flex-end}nav a.hide{display:inline-block}}
 
   .btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1405;
     font-weight:700;text-decoration:none;padding:15px 26px;border-radius:999px;font-size:1.05rem;border:0;cursor:pointer;
